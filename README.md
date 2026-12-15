@@ -11,8 +11,6 @@ each day and keep only the ones that still have one.
   <img src="chart.svg" width="840" alt="59,816 of 241,010 known throwaway domains are on the list; 73% have no mail server left">
 </picture>
 
-**59,816 domains on the list today.** 73% of all known throwaway domains have no mail server left.
-
 ## Get it
 
 ```
