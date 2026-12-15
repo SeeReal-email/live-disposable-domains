@@ -1,21 +1,22 @@
-MIT License
+SeeReal Live List License 1.0
 
-Copyright (c) 2026 SeeReal
+Copyright (c) 2026 SeeReal (seereal.email)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+You can use this list for free, also in commercial products, to protect your own service. For example:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+  - check signups, trials or orders in your own app or website
+  - clean your own mailing lists
+  - bundle it in an open-source library or plugin that people install to protect their own signups,
+    as long as this notice stays with it
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+What you can't do without asking first:
+
+  - use the list, or a large part of it, to build, feed or improve a service that checks, validates or scores
+    email addresses or domains for other people. That includes disposable or temp-mail detection, email
+    verification and fraud-scoring products, APIs and hosted services.
+  - publish or sell it as your own list or dataset, or merge it into one.
+
+Not sure if your use is fine, or want to use it in such a product? Write to silas@seereal.email.
+
+Keep this notice with any copy of the list. The list is provided as is, without any warranty. We're not liable
+for anything that results from using it.

@@ -87,4 +87,7 @@ fixes for typos like `gmial.com`.
 
 ## License
 
-MIT. Use it however you like.
+Free to use, also commercially, to protect your own app, website or mailing list, and in open-source plugins that
+people install for their own signups. Not allowed without asking: using it to build or feed a service that checks
+email addresses or domains for others (temp-mail detection, email verification, fraud scoring), or republishing it
+as your own list. Details in [LICENSE](LICENSE). Questions: silas@seereal.email.
