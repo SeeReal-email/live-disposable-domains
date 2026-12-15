@@ -17,19 +17,20 @@ jobs:
       - name: Download today's list
         run: |
           base=https://app.seereal.email/live-list
-          for f in domains.txt domains.json stats.json README.md; do
+          for f in domains.txt domains.json stats.json README.md chart.svg chart-dark.svg; do
             curl -fsSL --retry 3 "$base/$f" -o "$f.new"
           done
           # Only take the update if it looks sane: a real list, not an error page or an empty file.
           count=$(wc -l < domains.txt.new)
           if [ "$count" -lt 10000 ]; then echo "only $count domains, keeping yesterday's list"; exit 1; fi
-          for f in domains.txt domains.json stats.json README.md; do mv "$f.new" "$f"; done
+          for f in domains.txt domains.json stats.json README.md chart.svg chart-dark.svg; do mv "$f.new" "$f"; done
 
       - name: Commit if something changed
         run: |
-          if git diff --quiet; then echo "no changes"; exit 0; fi
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           count=$(wc -l < domains.txt | tr -d ' ')
           git config user.name "SeeReal"
           git config user.email "silas@seereal.email"
-          git commit -am "List of $(printf "%'d" "$count" 2>/dev/null || echo "$count") live disposable email domains"
+          git commit -m "List of $(printf "%'d" "$count" 2>/dev/null || echo "$count") live disposable email domains"
           git push
