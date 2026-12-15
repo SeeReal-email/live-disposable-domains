@@ -1,36 +1,35 @@
-# Live disposable email domains
+# live-disposable-domains
 
-A list of throwaway email domains that **can still receive mail today**. Updated every day.
+Throwaway email domains that still work. Checked every day.
 
-Most disposable-domain lists only ever add. Temp-mail services register cheap domains, use them until sites start
-blocking them, then drop them and move on. So a list that has been kept for years is mostly a record of domains
-that used to work, and it misses the new ones.
+Most disposable-email lists only ever grow. Temp-mail sites burn through domains, the old ones die, and nobody takes
+them off. So most of what's on those lists can't even receive mail anymore. We look up every domain's mail server
+each day and keep only the ones that still have one.
 
-This list is the other way round: every day each domain gets a fresh mail-server lookup, and only the ones that
-still work stay on it.
+```mermaid
+%%{init: {"theme": "base", "themeVariables": {"pie1": "#d6dbe4", "pie2": "#2563EB", "pie3": "#93b6ff", "pie4": "#f2c94c", "pieStrokeColor": "#ffffff", "pieOuterStrokeWidth": "0px", "pieSectionTextColor": "#181B25", "pieLegendTextColor": "#3f4654"}}}%%
+pie showData title 241,010 known throwaway domains, 2026-12-15
+    "No mail server anymore" : 176404
+    "On this list" : 59816
+    "Too new for this list (API only)" : 2370
+    "Other (unclear DNS, held back)" : 2420
+```
 
-| | Today (2026-12-15) |
-|---|---|
-| Known throwaway domains | 241,010 |
-| No mail server (MX record) anymore | 176,404 (73%) |
-| **On this list** | **59,816** |
-| Newer than 14 days (blocked by the API, not on this list yet) | 2,370 |
+**59,816 domains on the list today.** 73% of all known throwaway domains have no mail server left.
 
-## Files
-
-- [`domains.txt`](domains.txt): one domain per line, sorted
-- [`domains.json`](domains.json): `{"updated": "...", "count": ..., "domains": [...]}`
-- [`stats.json`](stats.json): the numbers above
-
-Raw link for your code:
+## Get it
 
 ```
 https://raw.githubusercontent.com/SeeReal-email/live-disposable-domains/main/domains.txt
 ```
 
+- [`domains.txt`](domains.txt): one domain per line, sorted
+- [`domains.json`](domains.json): same list, plus the date and the count
+- [`stats.json`](stats.json): the numbers from the chart
+
 ## Use it
 
-Check the part after the `@`, and the parent domain too (`x.mailinator.com` -> `mailinator.com`).
+Check the part after the `@`, and its parent domains too (`x.mailinator.com` is caught through `mailinator.com`).
 
 ```js
 const res = await fetch("https://raw.githubusercontent.com/SeeReal-email/live-disposable-domains/main/domains.txt");
@@ -57,33 +56,27 @@ def is_disposable(email: str) -> bool:
     return any(".".join(parts[i:]) in blocked for i in range(len(parts) - 1))
 ```
 
-Load the list once and refresh it daily. Don't fetch it on every signup.
+Download it once and refresh it once a day. Please don't fetch it on every signup.
 
-## How it's made
+## Where it comes from
 
-- **Sources:** domains from the big public lists, domains that temp-mail sites hand out (we watch hundreds of
-  them), and domains we found ourselves by following where temp-mail services send their mail.
-- **Alive:** a fresh MX lookup every day. No mail server, no entry.
-- **Checked:** every domain is checked against the [SeeReal](https://seereal.email) engine, so privacy relays
-  (Apple Hide My Email, DuckDuckGo, Firefox Relay), big mail providers and universities never end up here.
-- **Extra care for popular sites:** a domain that's also a well-known website only stays if several public lists
-  agree it's temp mail.
-- **Not included:** inboxes for AI agents. They're real, working mailboxes, not throwaway ones.
-- **14-day delay:** a domain joins this list 14 days after we first see it. That's still far quicker than the big
-  lists: in [our study](https://seereal.email/en/blog/disposable-email-domains-study-2026), 97% of new temp-mail
-  domains were on none of them after two weeks.
+- the big public lists
+- domains that temp-mail sites hand out (we watch a few hundred of those sites)
+- domains we find by following where temp-mail services send their mail
 
-## Wrong entry?
+Every domain also goes through the [SeeReal](https://seereal.email) engine before it lands here, so privacy relays
+(Apple Hide My Email, DuckDuckGo, Firefox Relay), normal providers like Gmail, and universities stay out. A domain
+that's also a popular website only stays if several public lists agree it's temp mail. Inboxes for AI agents aren't
+on here either, since those are real mailboxes.
 
-If a real domain ended up here, [open an issue](../../issues/new) or write to silas@seereal.email. We remove it the
-same day.
+New domains show up here 14 days after we first see them. The SeeReal API blocks them from day one, which matters
+because most fake signups happen in a domain's first days. Even with the delay this list is quicker than the big
+ones: in [our study](https://seereal.email/en/blog/disposable-email-domains-study-2026), 97% of new temp-mail domains
+still weren't on any of them after two weeks.
 
-## What a list can't do
+## A real domain ended up in here?
 
-Temp-mail services add new domains every day, and most fake signups happen in a domain's first days, before any list
-has it. This list gets a domain after 14 days. The [SeeReal API](https://seereal.email/disposable-email-api) blocks
-it on day one, because it checks where a domain's mail goes instead of looking it up in a list. It also suggests
-fixes for typos like `gmial.com`.
+[Open an issue](../../issues/new) or email silas@seereal.email and we'll take it off the same day.
 
 ## License
 
