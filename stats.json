@@ -1,0 +1,11 @@
+{
+  "updated": "2026-12-15",
+  "known_disposable_domains": 241010,
+  "can_receive_mail": 63505,
+  "dead": 176404,
+  "dns_unknown": 1101,
+  "held_back_for_safety": 230,
+  "published": 59816,
+  "waiting_for_delay": 2370,
+  "delay_days": 14
+}
