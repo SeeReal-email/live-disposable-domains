@@ -6,14 +6,10 @@ Most disposable-email lists only ever grow. Temp-mail sites burn through domains
 them off. So most of what's on those lists can't even receive mail anymore. We look up every domain's mail server
 each day and keep only the ones that still have one.
 
-```mermaid
-%%{init: {"theme": "base", "themeVariables": {"pie1": "#d6dbe4", "pie2": "#2563EB", "pie3": "#93b6ff", "pie4": "#f2c94c", "pieStrokeColor": "#ffffff", "pieOuterStrokeWidth": "0px", "pieSectionTextColor": "#181B25", "pieLegendTextColor": "#3f4654"}}}%%
-pie showData title 241,010 known throwaway domains, 2026-12-15
-    "No mail server anymore" : 176404
-    "On this list" : 59816
-    "Too new for this list (API only)" : 2370
-    "Other (unclear DNS, held back)" : 2420
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="chart-dark.svg">
+  <img src="chart.svg" width="840" alt="59,816 of 241,010 known throwaway domains are on the list; 73% have no mail server left">
+</picture>
 
 **59,816 domains on the list today.** 73% of all known throwaway domains have no mail server left.
 
@@ -25,7 +21,7 @@ https://raw.githubusercontent.com/SeeReal-email/live-disposable-domains/main/dom
 
 - [`domains.txt`](domains.txt): one domain per line, sorted
 - [`domains.json`](domains.json): same list, plus the date and the count
-- [`stats.json`](stats.json): the numbers from the chart
+- [`stats.json`](stats.json): the numbers behind the chart
 
 ## Use it
 
