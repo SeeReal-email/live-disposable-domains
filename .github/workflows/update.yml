@@ -18,7 +18,7 @@ jobs:
         run: |
           base=https://app.seereal.email/live-list
           for f in domains.txt domains.json stats.json README.md chart.svg chart-dark.svg; do
-            curl -fsSL --retry 3 "$base/$f" -o "$f.new"
+            curl -fsSL --retry 3 -A "seereal-github-action" "$base/$f" -o "$f.new"
           done
           # Only take the update if it looks sane: a real list, not an error page or an empty file.
           count=$(wc -l < domains.txt.new)
