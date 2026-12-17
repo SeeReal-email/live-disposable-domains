@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16",
-  "known_disposable_domains": 241099,
-  "can_receive_mail": 63474,
-  "dead": 176334,
-  "dns_unknown": 1291,
-  "held_back_for_safety": 228,
-  "published": 59778,
-  "waiting_for_delay": 2359,
+  "updated": "2026-12-17",
+  "known_disposable_domains": 241229,
+  "can_receive_mail": 63550,
+  "dead": 176499,
+  "dns_unknown": 1180,
+  "held_back_for_safety": 229,
+  "published": 59798,
+  "waiting_for_delay": 2418,
   "delay_days": 14
 }
