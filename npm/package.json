@@ -1,0 +1,46 @@
+{
+  "name": "@seereal/disposable-domains",
+  "version": "1.0.0",
+  "description": "Disposable (temp-mail) email domains that still receive mail, checked every day. Fast offline isDisposable() check.",
+  "main": "index.js",
+  "module": "index.mjs",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.js"
+    },
+    "./domains.json": "./domains.json"
+  },
+  "files": [
+    "index.js",
+    "index.mjs",
+    "index.d.ts",
+    "domains.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "disposable-email",
+    "temp-mail",
+    "temporary-email",
+    "burner-email",
+    "throwaway-email",
+    "email-validation",
+    "blocklist",
+    "signup",
+    "fake-signups",
+    "free-trial-abuse"
+  ],
+  "homepage": "https://seereal.email/disposable-email-list",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SeeReal-email/live-disposable-domains.git",
+    "directory": "npm"
+  },
+  "bugs": "https://github.com/SeeReal-email/live-disposable-domains/issues",
+  "author": "Silas <silas@seereal.email> (https://seereal.email)",
+  "license": "SEE LICENSE IN LICENSE",
+  "sideEffects": false
+}
