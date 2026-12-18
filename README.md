@@ -6,13 +6,13 @@ Most disposable-email lists only ever grow. Temp-mail sites burn through domains
 them off. So most of what's on those lists can't even receive mail anymore. We look up every domain's mail server
 each day and keep only the ones that still have one.
 
-> **2,538 brand-new domains are waiting out a 14-day delay right now.** They land here on day 14.
+> **2,539 brand-new domains are waiting out a 14-day delay right now.** They land here on day 14.
 > The [SeeReal API](https://seereal.email/disposable-email-api) blocks them the first time someone signs up with one.
 > [Free key](https://seereal.email/get-key), no card.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="chart-dark.svg">
-  <img src="chart.svg" width="840" alt="59,958 of 241,328 known throwaway domains are on the list; 73% have no mail server left">
+  <img src="chart.svg" width="840" alt="60,020 of 241,386 known throwaway domains are on the list; 73% have no mail server left">
 </picture>
 
 ## Get it
