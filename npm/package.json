@@ -1,7 +1,7 @@
 {
   "name": "@seereal/disposable-domains",
   "version": "1.0.0",
-  "description": "Disposable (temp-mail) email domains that still receive mail, checked every day. Fast offline isDisposable() check.",
+  "description": "Disposable email domains list: temp-mail domains that still receive mail, checked every day. Fast offline isDisposable() check.",
   "main": "index.js",
   "module": "index.mjs",
   "types": "index.d.ts",
@@ -31,7 +31,14 @@
     "blocklist",
     "signup",
     "fake-signups",
-    "free-trial-abuse"
+    "free-trial-abuse",
+    "disposable-email-domains",
+    "disposable-email-addresses",
+    "disposable",
+    "temp-email",
+    "temporary-email-domains",
+    "is-disposable",
+    "email-domains"
   ],
   "homepage": "https://seereal.email/disposable-email-list",
   "repository": {

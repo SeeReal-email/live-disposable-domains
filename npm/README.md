@@ -1,6 +1,7 @@
 # @seereal/disposable-domains
 
-Throwaway email domains that still work, as an npm package. Checked every day, published every week.
+A disposable email domains list (temp mail, burner and throwaway addresses) as an npm package. Only domains that
+still receive mail, checked every day, published every week.
 
 Most disposable-email lists only ever grow, so most of what's on them can't even receive mail anymore. This one
 only keeps domains that still have a working mail server. It comes from the
