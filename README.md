@@ -12,7 +12,7 @@ each day and keep only the ones that still have one.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="chart-dark.svg">
-  <img src="chart.svg" width="840" alt="59,212 of 240,569 known throwaway domains are on the list; 73% have no mail server left">
+  <img src="chart.svg" width="840" alt="59,355 of 240,711 known throwaway domains are on the list; 73% have no mail server left">
 </picture>
 
 ## Get it
